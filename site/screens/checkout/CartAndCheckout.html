@@ -1,0 +1,410 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout — Dynasty Eat &amp; Greet (Demo)</title>
+  <meta name="description" content="Review your cart, generate a WhatsApp order to +92 344 4900136, or test the simulated demonstration checkout.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 32 32&#39;%3E%3Crect width=&#39;32&#39; height=&#39;32&#39; rx=&#39;6&#39; fill=&#39;%2316130E&#39;/%3E%3Ctext x=&#39;16&#39; y=&#39;22&#39; text-anchor=&#39;middle&#39; font-family=&#39;Georgia,serif&#39; font-size=&#39;18&#39; fill=&#39;%23E8C177&#39;%3ED%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C8A45D',
+        'success': '#6EE7B7',
+        'warning': '#FCD34D',
+        'light-primary': '#775A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8A45D',
+        'light-on-primary-container': '#261900',
+        'light-secondary': '#6C5C3F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F6E0BB',
+        'light-on-secondary-container': '#3B2F15',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F2',
+        'light-surface-container-low': '#FBF2E9',
+        'light-surface-container': '#F5EDE4',
+        'light-surface-container-high': '#EFE7DE',
+        'light-on-surface': '#1E1B16',
+        'light-on-surface-variant': '#4D4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'dark-primary': '#E8C177',
+        'dark-on-primary': '#402D00',
+        'dark-primary-container': '#C8A45D',
+        'dark-on-primary-container': '#261900',
+        'dark-secondary': '#D9C4A0',
+        'dark-on-secondary': '#3B2F15',
+        'dark-secondary-container': '#55472C',
+        'dark-on-secondary-container': '#F6E0BB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#16130E',
+        'dark-on-background': '#E9E1D9',
+        'dark-surface': '#16130E',
+        'dark-surface-container-lowest': '#110E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2D2924',
+        'dark-surface-container-highest': '#38342E',
+        'dark-on-surface': '#E9E1D9',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4D4639',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-md py-gutter-sm text-center">
+    <p class="font-label text-label-sm text-dark-primary tracking-wide" data-design-text-token="label-sm">
+      DEMONSTRATION CHECKOUT · No real payment or server submission occurs · WhatsApp targets verified +92 344 4900136
+    </p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded border border-dark-primary flex items-center justify-center font-headline text-title-lg text-dark-primary">D</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-dark-on-surface leading-none" data-design-text-token="title-lg">Dynasty</span>
+          <span class="font-label text-label-sm text-dark-primary tracking-widest uppercase" data-design-text-token="label-sm">Eat &amp; Greet</span>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">Home</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">Menu</a>
+        <a href="CartAndCheckout.html" class="font-label text-label-lg text-dark-primary uppercase tracking-wider">Cart &amp; Checkout</a>
+        <a href="../about-gallery-contact/AboutGalleryContact.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">About &amp; Contact</a>
+      </nav>
+      <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-primary hover:underline uppercase tracking-wider">+ Add More Items</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-lg py-gutter-xl">
+    <div class="mb-gutter-xl">
+      <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest">Order Summary &amp; Dispatch</span>
+      <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-1" data-design-text-token="headline-lg">Shopping Cart &amp; Checkout</h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left: Cart Items -->
+      <section class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-dark-on-surface">Selected Dishes</h2>
+          <button id="clear-cart-btn" type="button" class="font-label text-label-sm text-dark-error hover:underline">Clear Cart</button>
+        </div>
+        <div id="cart-items-list" class="flex flex-col gap-gutter-sm"></div>
+        <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex justify-between font-body text-body-md text-dark-on-surface-variant">
+            <span>Subtotal</span>
+            <span id="summary-subtotal" class="tabular-nums">Rs 0</span>
+          </div>
+          <div class="flex justify-between font-body text-body-md text-dark-on-surface-variant">
+            <span>Service Mode</span>
+            <span id="summary-mode">Delivery (20–40 min)</span>
+          </div>
+          <div class="pt-gutter-sm border-t border-dark-outline-variant flex justify-between items-baseline">
+            <span class="font-headline text-headline-sm text-dark-on-surface">Estimated Total</span>
+            <span id="summary-total" class="font-headline text-headline-sm text-dark-primary tabular-nums">Rs 0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Dual Ordering System -->
+      <section class="lg:col-span-6 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Service Mode Toggle -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-dark-on-surface">Fulfillment Method</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button id="mode-delivery" type="button" class="px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-primary text-dark-on-primary border-dark-primary">Delivery</button>
+            <button id="mode-pickup" type="button" class="px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-surface-container-low text-dark-on-surface-variant border-dark-outline-variant">Pickup</button>
+          </div>
+        </div>
+
+        <!-- Ordering Method Tabs -->
+        <div class="grid grid-cols-2 border-b border-dark-outline-variant">
+          <button id="tab-wa" type="button" class="pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-dark-primary text-dark-primary">A. WhatsApp Order</button>
+          <button id="tab-sim" type="button" class="pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-transparent text-dark-on-surface-variant">B. Simulated Checkout</button>
+        </div>
+
+        <!-- Panel A: WhatsApp Ordering -->
+        <div id="panel-wa" class="flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-dark-on-surface-variant">
+            Generates a formatted order summary for Dynasty Eat &amp; Greet’s verified phone (<span class="text-dark-primary tabular-nums">+92 344 4900136</span>). Clicking opens WhatsApp so you can review before sending — nothing is sent automatically.
+          </p>
+          <pre id="wa-preview" class="rounded bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md font-label text-label-sm text-dark-on-surface-variant whitespace-pre-wrap"></pre>
+          <a id="wa-launch-btn" href="https://wa.me/923444900136" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+            <span>Open Order in WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Panel B: Simulated Demo Checkout -->
+        <form id="panel-sim" hidden novalidate class="flex flex-col gap-gutter-md">
+          <div class="rounded bg-dark-surface-container-low border border-dark-primary/40 px-4 py-3">
+            <p class="font-label text-label-sm text-dark-primary">
+              Demonstration Only: No payment is processed and no customer data is transmitted or stored on a server.
+            </p>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Customer Name *</span>
+            <input id="sim-name" type="text" placeholder="e.g. Usman Tariq" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Phone Number *</span>
+            <input id="sim-phone" type="tel" inputmode="tel" placeholder="e.g. 0300-1234567" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          </label>
+
+          <label id="sim-address-wrap" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-dark-on-surface">Delivery Address (Daska) *</span>
+            <input id="sim-address" type="text" placeholder="House / Street / Sector near Civil Chowk, Daska" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+          </label>
+
+          <p id="sim-error" hidden role="alert" class="font-body text-body-md text-dark-error"></p>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">
+            <span>Place Demo Order</span>
+          </button>
+        </form>
+
+        <!-- Demo Confirmation Receipt -->
+        <div id="sim-confirmation" hidden class="rounded-md bg-dark-surface-container-low border border-dark-primary p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm text-dark-primary">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">check_circle</span>
+            <h3 class="font-headline text-headline-sm">Demo Order Confirmed</h3>
+          </div>
+          <p id="sim-receipt-text" class="font-body text-body-md text-dark-on-surface-variant"></p>
+          <p class="font-label text-label-sm text-dark-primary">Note: This is a simulated demonstration receipt. No real order was sent.</p>
+          <button id="sim-reset-btn" type="button" class="self-start font-label text-label-lg text-dark-primary hover:underline mt-2">Start Another Demo Order</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-8 px-gutter-md text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant">
+      Dynasty Eat &amp; Greet · Civil Chowk, Daska · +92 344 4900136 · Independent Website Demonstration
+    </p>
+  </footer>
+
+  <script>
+    (function() {
+      const CART_KEY = 'dynasty_daska_cart_v1';
+      let fulfillment = 'Delivery';
+
+      function formatRs(n) { return 'Rs ' + Number(n).toLocaleString('en-PK'); }
+      function readCart() {
+        try {
+          const raw = localStorage.getItem(CART_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return window.__memCart || [
+          { id: 'bbq-gold-platter', name: 'Dynasty Gold Platter', price: 6500, category: 'BBQ', qty: 1 },
+          { id: 'mutton-karahi', name: 'Mutton Special Dynasty Karahi (Desi Ghee)', price: 2700, category: 'Karahi & Handi', qty: 1 }
+        ];
+      }
+      function writeCart(items) {
+        window.__memCart = items;
+        try { localStorage.setItem(CART_KEY, JSON.stringify(items)); } catch (e) {}
+        render();
+      }
+
+      function render() {
+        const cart = readCart();
+        const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        document.getElementById('summary-subtotal').textContent = formatRs(subtotal);
+        document.getElementById('summary-total').textContent = formatRs(subtotal);
+        document.getElementById('summary-mode').textContent = fulfillment === 'Delivery' ? 'Delivery (20–40 min)' : 'Pickup (Civil Chowk, Daska)';
+
+        const list = document.getElementById('cart-items-list');
+        if (!cart.length) {
+          list.innerHTML = '<div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-8 text-center flex flex-col items-center gap-gutter-sm"><p class="font-body text-body-md text-dark-on-surface-variant">Your cart is empty.</p><a href="../menu/Menu.html" class="px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase">Browse Menu</a></div>';
+        } else {
+          list.innerHTML = cart.map(item => `
+            <div class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="min-w-0">
+                <h3 class="font-title text-title-lg text-dark-on-surface truncate">${item.name}</h3>
+                <p class="font-label text-label-sm text-dark-primary tabular-nums">${formatRs(item.price)} each</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm shrink-0">
+                <div class="inline-flex items-center rounded border border-dark-outline-variant bg-dark-surface-container-low">
+                  <button data-dec="${item.id}" type="button" class="w-8 h-8 text-dark-on-surface">-</button>
+                  <span class="w-7 text-center font-label text-label-sm tabular-nums">${item.qty}</span>
+                  <button data-inc="${item.id}" type="button" class="w-8 h-8 text-dark-on-surface">+</button>
+                </div>
+                <button data-rem="${item.id}" type="button" aria-label="Remove ${item.name}" class="text-dark-on-surface-variant hover:text-dark-error">
+                  <span class="material-symbols-outlined text-lg" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </div>
+          `).join('');
+        }
+
+        const lines = cart.length
+          ? cart.map(i => `• ${i.qty}x ${i.name} — ${formatRs(i.price * i.qty)}`).join('\n')
+          : '(No items selected yet)';
+        const waText = `Assalam-o-Alaikum Dynasty Eat & Greet (Daska),\nOrder Type: ${fulfillment}\n\nItems:\n${lines}\n\nEstimated Total: ${formatRs(subtotal)}\n\n(Sent via Website Demo)`;
+        document.getElementById('wa-preview').textContent = waText;
+        document.getElementById('wa-launch-btn').href = 'https://wa.me/923444900136?text=' + encodeURIComponent(waText);
+      }
+
+      document.addEventListener('click', (e) => {
+        const inc = e.target.closest('[data-inc]');
+        if (inc) {
+          const cart = readCart();
+          const item = cart.find(c => c.id === inc.getAttribute('data-inc'));
+          if (item) { item.qty++; writeCart(cart); }
+        }
+        const dec = e.target.closest('[data-dec]');
+        if (dec) {
+          let cart = readCart();
+          const id = dec.getAttribute('data-dec');
+          const item = cart.find(c => c.id === id);
+          if (item) { item.qty--; if (item.qty <= 0) cart = cart.filter(c => c.id !== id); writeCart(cart); }
+        }
+        const rem = e.target.closest('[data-rem]');
+        if (rem) {
+          const id = rem.getAttribute('data-rem');
+          writeCart(readCart().filter(c => c.id !== id));
+        }
+      });
+
+      document.getElementById('clear-cart-btn').addEventListener('click', () => writeCart([]));
+
+      document.getElementById('mode-delivery').addEventListener('click', () => {
+        fulfillment = 'Delivery';
+        document.getElementById('mode-delivery').className = 'px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-primary text-dark-on-primary border-dark-primary';
+        document.getElementById('mode-pickup').className = 'px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-surface-container-low text-dark-on-surface-variant border-dark-outline-variant';
+        document.getElementById('sim-address-wrap').hidden = false;
+        render();
+      });
+
+      document.getElementById('mode-pickup').addEventListener('click', () => {
+        fulfillment = 'Pickup';
+        document.getElementById('mode-pickup').className = 'px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-primary text-dark-on-primary border-dark-primary';
+        document.getElementById('mode-delivery').className = 'px-4 py-2.5 rounded border font-label text-label-lg uppercase tracking-wider bg-dark-surface-container-low text-dark-on-surface-variant border-dark-outline-variant';
+        document.getElementById('sim-address-wrap').hidden = true;
+        render();
+      });
+
+      document.getElementById('tab-wa').addEventListener('click', () => {
+        document.getElementById('panel-wa').hidden = false;
+        document.getElementById('panel-sim').hidden = true;
+        document.getElementById('sim-confirmation').hidden = true;
+        document.getElementById('tab-wa').className = 'pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-dark-primary text-dark-primary';
+        document.getElementById('tab-sim').className = 'pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-transparent text-dark-on-surface-variant';
+      });
+
+      document.getElementById('tab-sim').addEventListener('click', () => {
+        document.getElementById('panel-wa').hidden = true;
+        document.getElementById('panel-sim').hidden = false;
+        document.getElementById('sim-confirmation').hidden = true;
+        document.getElementById('tab-sim').className = 'pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-dark-primary text-dark-primary';
+        document.getElementById('tab-wa').className = 'pb-3 font-label text-label-lg uppercase tracking-wider border-b-2 border-transparent text-dark-on-surface-variant';
+      });
+
+      document.getElementById('panel-sim').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cart = readCart();
+        const name = document.getElementById('sim-name').value.trim();
+        const phone = document.getElementById('sim-phone').value.trim();
+        const addr = document.getElementById('sim-address').value.trim();
+        const err = document.getElementById('sim-error');
+
+        if (!cart.length) { err.textContent = 'Please add at least one dish to your cart.'; err.hidden = false; return; }
+        if (!name || !phone || (fulfillment === 'Delivery' && !addr)) {
+          err.textContent = 'Please complete all required demonstration fields.';
+          err.hidden = false;
+          return;
+        }
+        err.hidden = true;
+        const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        document.getElementById('sim-receipt-text').textContent = `Thank you, ${name}. Demo reference #DYN-${Math.floor(1000 + Math.random() * 9000)} for ${fulfillment} (${formatRs(total)}).`;
+        document.getElementById('panel-sim').hidden = true;
+        document.getElementById('sim-confirmation').hidden = false;
+      });
+
+      document.getElementById('sim-reset-btn').addEventListener('click', () => {
+        document.getElementById('sim-confirmation').hidden = true;
+        document.getElementById('panel-sim').hidden = false;
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

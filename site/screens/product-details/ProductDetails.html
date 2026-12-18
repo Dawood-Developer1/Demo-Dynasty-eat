@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Dynasty Eat &amp; Greet (Demo)</title>
+  <meta name="description" content="Dish details, platter breakdown, quantity controls, and WhatsApp ordering for Dynasty Eat &amp; Greet Daska.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 32 32&#39;%3E%3Crect width=&#39;32&#39; height=&#39;32&#39; rx=&#39;6&#39; fill=&#39;%2316130E&#39;/%3E%3Ctext x=&#39;16&#39; y=&#39;22&#39; text-anchor=&#39;middle&#39; font-family=&#39;Georgia,serif&#39; font-size=&#39;18&#39; fill=&#39;%23E8C177&#39;%3ED%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C8A45D',
+        'success': '#6EE7B7',
+        'warning': '#FCD34D',
+        'light-primary': '#775A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8A45D',
+        'light-on-primary-container': '#261900',
+        'light-secondary': '#6C5C3F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F6E0BB',
+        'light-on-secondary-container': '#3B2F15',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F2',
+        'light-surface-container-low': '#FBF2E9',
+        'light-surface-container': '#F5EDE4',
+        'light-surface-container-high': '#EFE7DE',
+        'light-on-surface': '#1E1B16',
+        'light-on-surface-variant': '#4D4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'dark-primary': '#E8C177',
+        'dark-on-primary': '#402D00',
+        'dark-primary-container': '#C8A45D',
+        'dark-on-primary-container': '#261900',
+        'dark-secondary': '#D9C4A0',
+        'dark-on-secondary': '#3B2F15',
+        'dark-secondary-container': '#55472C',
+        'dark-on-secondary-container': '#F6E0BB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#16130E',
+        'dark-on-background': '#E9E1D9',
+        'dark-surface': '#16130E',
+        'dark-surface-container-lowest': '#110E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2D2924',
+        'dark-surface-container-highest': '#38342E',
+        'dark-on-surface': '#E9E1D9',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4D4639',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-md py-gutter-sm text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant tracking-wide" data-design-text-token="label-sm">
+      Near Civil Chowk, Daska · Open Daily 1:00 PM – 1:00 AM · Independent Website Demonstration
+    </p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded border border-dark-primary flex items-center justify-center font-headline text-title-lg text-dark-primary">D</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-dark-on-surface leading-none" data-design-text-token="title-lg">Dynasty</span>
+          <span class="font-label text-label-sm text-dark-primary tracking-widest uppercase" data-design-text-token="label-sm">Eat &amp; Greet</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors" data-design-text-token="label-lg">Home</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors" data-design-text-token="label-lg">Menu</a>
+        <a href="../menu/Menu.html?cat=BBQ" class="font-label text-label-lg text-dark-primary uppercase tracking-wider" data-design-text-token="label-lg">Platters &amp; Deals</a>
+        <a href="../about-gallery-contact/AboutGalleryContact.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors" data-design-text-token="label-lg">About &amp; Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../checkout/CartAndCheckout.html" class="relative inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-lg text-dark-primary" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+          <span id="cart-badge" class="font-label text-label-sm bg-dark-primary text-dark-on-primary px-2 py-0.5 rounded-full tabular-nums" data-design-text-token="label-sm">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-lg py-gutter-xl">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm font-label text-label-sm text-dark-on-surface-variant mb-gutter-lg">
+      <a href="../home/Home.html" class="hover:text-dark-primary">Home</a>
+      <span>/</span>
+      <a href="../menu/Menu.html" class="hover:text-dark-primary">Menu</a>
+      <span>/</span>
+      <span id="crumb-title" class="text-dark-primary">Dynasty Gold Platter</span>
+    </nav>
+
+    <!-- Product Detail Grid -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <div class="lg:col-span-6 rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+        <img id="detail-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw" alt="Dynasty Gold Platter" class="w-full aspect-[4/3] object-cover">
+      </div>
+
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="detail-cat" class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">BBQ &amp; Grill · Signature Platter</span>
+          <h1 id="detail-title" class="font-display text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">Dynasty Gold Platter</h1>
+          <p id="detail-price" class="font-headline text-headline-sm text-dark-primary tabular-nums" data-design-text-token="headline-sm">Rs 6,500</p>
+        </div>
+
+        <p id="detail-desc" class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          6 chicken malai boti, 6 green boti, 6 tikka boti, 6 shashlik boti, 2 Turkish kabab, 2 reshmi kabab, 2 beef kabab, 1 tikka piece, 4 fish tikka, 4 Rajasthani tikka, Afghani pulao, 2 roghni naan, mint raita, and BBQ sauce.
+        </p>
+
+        <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md grid grid-cols-2 gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant block">Preparation</span>
+            <span class="font-title text-title-lg text-dark-on-surface">20–40 min</span>
+          </div>
+          <div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant block">Service</span>
+            <span class="font-title text-title-lg text-dark-on-surface">Dine-in, Delivery, Pickup</span>
+          </div>
+        </div>
+
+        <!-- Quantity & Actions -->
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+          <div class="inline-flex items-center rounded border border-dark-outline-variant bg-dark-surface-container-low">
+            <button id="qty-dec" type="button" aria-label="Decrease quantity" class="w-11 h-11 flex items-center justify-center text-dark-on-surface hover:text-dark-primary">-</button>
+            <span id="qty-val" class="w-10 text-center font-label text-label-lg tabular-nums">1</span>
+            <button id="qty-inc" type="button" aria-label="Increase quantity" class="w-11 h-11 flex items-center justify-center text-dark-on-surface hover:text-dark-primary">+</button>
+          </div>
+
+          <button id="add-detail-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 min-w-[200px] inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">
+            <span class="material-symbols-outlined text-lg" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">Add to Cart</span>
+          </button>
+        </div>
+
+        <a id="wa-direct-btn" href="https://wa.me/923444900136" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-primary font-label text-label-lg uppercase tracking-wider hover:border-dark-primary transition-colors">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>Order This Item on WhatsApp (+92 344 4900136)</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Switch / Explore Other Signature Dishes -->
+    <section class="mt-16 pt-12 border-t border-dark-outline-variant">
+      <h2 class="font-headline text-headline-sm text-dark-on-surface mb-gutter-lg" data-design-text-token="headline-sm">More Signature Selections</h2>
+      <div id="related-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg"></div>
+    </section>
+  </main>
+
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-8 px-gutter-md text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant">
+      Dynasty Eat &amp; Greet · Civil Chowk, Daska · +92 344 4900136 · Independent Website Demonstration
+    </p>
+  </footer>
+
+  <div id="toast" hidden role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 rounded bg-dark-surface-container-high border border-dark-primary px-5 py-3 text-body-md text-dark-on-surface"></div>
+
+  <script data-stitch-original-script="1903d59145498a30===../../images/bbq_gold_platter.jpg|||8f5b26bd0b5eba35===../../images/karahi_desi_ghee.jpg|||2a23d9e4a705b050===../../images/biryani_matka.jpg|||fc8968c225a0d707===../../images/chinese_wok_cuisine.jpg|||743c30ea553cc2f0===../../images/stone_baked_pizza.jpg|||1903d59145498a30===../../images/bbq_gold_platter.jpg">
+    (function() {
+      const CART_KEY = 'dynasty_daska_cart_v1';
+      const ITEMS = [
+        { id: 'bbq-gold-platter', name: 'Dynasty Gold Platter', category: 'BBQ', price: 6500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw', desc: '6 chicken malai boti, 6 green boti, 6 tikka boti, 6 shashlik boti, 2 Turkish kabab, 2 reshmi kabab, 2 beef kabab, 1 tikka piece, 4 fish tikka, 4 Rajasthani tikka, Afghani pulao, 2 roghni naan, mint raita, and BBQ sauce.' },
+        { id: 'mutton-special-dynasty-karahi', name: 'Mutton Special Dynasty Karahi (Desi Ghee)', category: 'Karahi & Handi', price: 2700, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDI9-9uDjIKiFuML2nkVRZDoGDk-uLjBchlCW-0Trz4M0bBLPtQRW2IltQqqIIt6axDGK2Q2uo3Y3nkbS25mwE4VX_PanYNZ-NSX2WIHJtDlcLeNp4D9kfUdvOJCHXPoRHNSDusDvz5enVYhjc1O3LEHItmW5UkHQCmNOBtqavXiLI5HX_JVrW4Rn8JbeSfCDHRxwn209NwDhJxl7qsytapd_KhOjeuMFnEa72gK40mLMI_5wxhSorAJw', desc: 'Slow-simmered tender mutton finished in pure desi ghee with fresh ginger juliennes and green chillies.' },
+        { id: 'mutton-matka-gosht', name: 'Mutton Matka Gosht', category: 'Pakistani Food', price: 5495, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDHcNktAmzNbHJb_mfgnwrgVbuu941bYR4j_xnqIm030nBJYWrRrtIwuc-3Mh9p3l2e7FDtEBawDKKEpgIoRRgrCdbXQ-92xsd0AQM_2RvbdK3oOuTsiGuKmhNqyy4tXzBHC7HqXQP2LVDO6C_UjjYNKeKd8x4KpY5FyR4r1657CHo7c6dzpNogqlY88zEtFLF7prEM7D3BRkJ31TxvcFzf0MZr6BHJ3tjdzc_pT_Sun7BHYw-xMA', desc: 'Dynasty chef specialty slow-cooked in a traditional sealed clay matka.' },
+        { id: 'chicken-manchurian', name: 'Chicken Manchurian', category: 'Chinese', price: 1350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCXhW3lDKFEwvfiWtyqd0uYt_X72eM_o6pkxD6tokGg-IZa6HkWUMX0PyaVFjbDQA01IJs5FfsxrbWFWvOAHBTie6QkdmGhVvoo4FHNBe4Wnhf82sX2i2fYQ0_wVw9w0RkBbJBV5-klsg3k1drBB1IJG5t_wLZz53LzRK1hjgtdQgBrTjnD8fnvY6TjbHMYWOY2n6vH373Jq70lE2lKJrsmeksezb8FJ4gUWpAzciXqUJxbXlM8LGb-OtqSpEA', desc: 'Classic wok-tossed chicken in rich garlic-tomato Manchurian gravy.' },
+        { id: 'dynasty-special-pizza', name: 'Dynasty Special Pizza', category: 'Pizza', price: 1600, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCHDede5aUy_q-kDJZJa8QNtEQijqQO62AwFLR85qGtd5IeVia6mX_395w9ELqavc9SniZ_M9REroSltRzaNDx1aSX4-pNsTMgbIlayp85zqbKH5B3tsMOUTdl0pO8I_Hu1AuegwZxV4iMZo_uTbDge7aTr98TDA3LEhj2t-LUgE3jotzL-tnsKdB6gTUI1sU8Oe1h-ANAtU2vrWAL_qkK2C8w7_Lfu3emdOORKM6FM-2k7ZqRnloNfu9c', desc: 'House signature stone-baked pizza layered with spiced chicken and golden mozzarella.' },
+        { id: 'mandi-platter-1', name: 'Mandi Platter 1', category: 'BBQ', price: 3995, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw', desc: '4 fish tikka, 4 chicken boti, 2 beef kabab, 2 chicken kabab, Afghani pulao, mint raita, mandi sauce, 1.5L drink.' }
+      ];
+
+      function formatRs(n) { return 'Rs ' + Number(n).toLocaleString('en-PK'); }
+      function readCart() { try { return JSON.parse(localStorage.getItem(CART_KEY) || '[]'); } catch (e) { return []; } }
+      function updateBadge() {
+        const c = readCart().reduce((s, i) => s + i.qty, 0);
+        document.getElementById('cart-badge').textContent = c;
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const itemId = params.get('item') || 'bbq-gold-platter';
+      let current = ITEMS.find(i => i.id === itemId) || ITEMS[0];
+      let qty = 1;
+
+      function renderDetail() {
+        document.getElementById('crumb-title').textContent = current.name;
+        document.getElementById('detail-img').src = current.img;
+        document.getElementById('detail-img').alt = current.name;
+        document.getElementById('detail-cat').textContent = current.category;
+        document.getElementById('detail-title').textContent = current.name;
+        document.getElementById('detail-price').textContent = formatRs(current.price);
+        document.getElementById('detail-desc').textContent = current.desc;
+        document.getElementById('qty-val').textContent = qty;
+
+        const msg = `Assalam-o-Alaikum Dynasty Eat & Greet (Daska), I would like to order (Demo):\n- ${qty}x ${current.name} (${formatRs(current.price * qty)})`;
+        document.getElementById('wa-direct-btn').href = 'https://wa.me/923444900136?text=' + encodeURIComponent(msg);
+      }
+
+      document.getElementById('qty-inc').addEventListener('click', () => { qty++; renderDetail(); });
+      document.getElementById('qty-dec').addEventListener('click', () => { if (qty > 1) { qty--; renderDetail(); } });
+      document.getElementById('add-detail-btn').addEventListener('click', () => {
+        const cart = readCart();
+        const ex = cart.find(c => c.id === current.id);
+        if (ex) ex.qty += qty;
+        else cart.push({ id: current.id, name: current.name, price: current.price, category: current.category, qty });
+        try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {}
+        updateBadge();
+        const t = document.getElementById('toast');
+        t.textContent = `${qty}x ${current.name} added to cart`;
+        t.hidden = false;
+        setTimeout(() => { t.hidden = true; }, 2200);
+      });
+
+      document.getElementById('related-grid').innerHTML = ITEMS.filter(i => i.id !== current.id).slice(0, 4).map(i => `
+        <a href="ProductDetails.html?item=${i.id}" class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-dark-primary transition-colors">
+          <span class="font-label text-label-sm text-dark-primary">${i.category}</span>
+          <h3 class="font-headline text-title-lg text-dark-on-surface">${i.name}</h3>
+          <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">${formatRs(i.price)}</span>
+        </a>
+      `).join('');
+
+      renderDetail();
+      updateBadge();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About, Gallery &amp; Contact — Dynasty Eat &amp; Greet Daska (Demo)</title>
+  <meta name="description" content="Learn about Dynasty Eat &amp; Greet near Civil Chowk, Daska. View culinary gallery, opening hours (1 PM – 1 AM), and direct phone contact.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 32 32&#39;%3E%3Crect width=&#39;32&#39; height=&#39;32&#39; rx=&#39;6&#39; fill=&#39;%2316130E&#39;/%3E%3Ctext x=&#39;16&#39; y=&#39;22&#39; text-anchor=&#39;middle&#39; font-family=&#39;Georgia,serif&#39; font-size=&#39;18&#39; fill=&#39;%23E8C177&#39;%3ED%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C8A45D',
+        'success': '#6EE7B7',
+        'warning': '#FCD34D',
+        'light-primary': '#775A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8A45D',
+        'light-on-primary-container': '#261900',
+        'light-secondary': '#6C5C3F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F6E0BB',
+        'light-on-secondary-container': '#3B2F15',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F2',
+        'light-surface-container-low': '#FBF2E9',
+        'light-surface-container': '#F5EDE4',
+        'light-surface-container-high': '#EFE7DE',
+        'light-on-surface': '#1E1B16',
+        'light-on-surface-variant': '#4D4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'dark-primary': '#E8C177',
+        'dark-on-primary': '#402D00',
+        'dark-primary-container': '#C8A45D',
+        'dark-on-primary-container': '#261900',
+        'dark-secondary': '#D9C4A0',
+        'dark-on-secondary': '#3B2F15',
+        'dark-secondary-container': '#55472C',
+        'dark-on-secondary-container': '#F6E0BB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#16130E',
+        'dark-on-background': '#E9E1D9',
+        'dark-surface': '#16130E',
+        'dark-surface-container-lowest': '#110E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2D2924',
+        'dark-surface-container-highest': '#38342E',
+        'dark-on-surface': '#E9E1D9',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4D4639',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-md py-gutter-sm text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant tracking-wide" data-design-text-token="label-sm">
+      Near Civil Chowk, Daska · Open Daily 1:00 PM – 1:00 AM · Independent Website Demonstration
+    </p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded border border-dark-primary flex items-center justify-center font-headline text-title-lg text-dark-primary">D</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-dark-on-surface leading-none">Dynasty</span>
+          <span class="font-label text-label-sm text-dark-primary tracking-widest uppercase">Eat &amp; Greet</span>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">Home</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">Menu</a>
+        <a href="../checkout/CartAndCheckout.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider">Cart &amp; Checkout</a>
+        <a href="AboutGalleryContact.html" class="font-label text-label-lg text-dark-primary uppercase tracking-wider">About &amp; Contact</a>
+      </nav>
+      <a href="tel:+923444900136" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-primary font-label text-label-sm tabular-nums hover:border-dark-primary">
+        <span class="material-symbols-outlined text-base" aria-hidden="true">call</span>
+        <span>+92 344 4900136</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-section">
+    <!-- About Us -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest">About Us · Demonstration Editorial</span>
+        <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Family Hospitality in the Heart of Daska</h1>
+        <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Located near Civil Chowk in Daska, Dynasty Eat &amp; Greet brings together traditional Pakistani karahi, charcoal BBQ platters, wok-tossed Chinese, and contemporary fast food under one welcoming family roof.
+        </p>
+        <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Whether gathering for a Dynasty Gold Platter dinner, ordering a quick Zinger Deal, or hosting a family celebration, our kitchen serves daily from 1:00 PM to 1:00 AM.
+        </p>
+      </div>
+      <div class="lg:col-span-6 rounded-md overflow-hidden border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAUZXNh6rEW7LmfqTCwzKj0mDCsXz4O-CK09y4Zu8vZZthc_1PZ0_hByOjI_MjnRdkZYma7e86BiNo-Mms-0Wez0hMSJusfq6hpPi3cVATZnVlKwZSr0TNAi98V3qSXKg-YPzdBLJNYewAbV1RpWseRHpyeq3L15yAIz1Qp6gjvGeOZsl0yXcGTkzxKpBML346BO7knE8CKb_ojZ94XOA2dqZg1H-UT0308kAoJ8tMR2VLAvvdQXasZhCDvrg" alt="Dynasty Eat &amp; Greet dining room concept (demonstration visual)" class="w-full h-80 object-cover">
+      </div>
+    </section>
+
+    <!-- Culinary Gallery -->
+    <section>
+      <div class="mb-gutter-lg">
+        <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest">Demonstration Culinary Visuals</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-1" data-design-text-token="headline-lg">Gallery</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1u3QBUECOE8tjMdOzEiQJ7y0EZmauAiIdE7ak1xd4KWIWVlwZBnMSTHSp32Kj20JCcpOMkzADCeiSMQZnA0zzY3GlRk_mEwZRUnV9o7z1pMvOHph264uorCbcnHhQ2Pk1OtCPj0OSvDPCgPvlo2nGn4f109mmWTAhbpzzmCeDWdaPQ_53aBbbHufByw_rcu7eiyh9VM4IeTLKaXKNw7S8L_U9mPSDzTzIUYMN1cfv5aM0KRRPZ5UYbKYm" alt="Family feast spread" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI9-9uDjIKiFuML2nkVRZDoGDk-uLjBchlCW-0Trz4M0bBLPtQRW2IltQqqIIt6axDGK2Q2uo3Y3nkbS25mwE4VX_PanYNZ-NSX2WIHJtDlcLeNp4D9kfUdvOJCHXPoRHNSDusDvz5enVYhjc1O3LEHItmW5UkHQCmNOBtqavXiLI5HX_JVrW4Rn8JbeSfCDHRxwn209NwDhJxl7qsytapd_KhOjeuMFnEa72gK40mLMI_5wxhSorAJw" alt="Desi ghee mutton karahi" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw" alt="Charcoal BBQ platter" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXhW3lDKFEwvfiWtyqd0uYt_X72eM_o6pkxD6tokGg-IZa6HkWUMX0PyaVFjbDQA01IJs5FfsxrbWFWvOAHBTie6QkdmGhVvoo4FHNBe4Wnhf82sX2i2fYQ0_wVw9w0RkBbJBV5-klsg3k1drBB1IJG5t_wLZz53LzRK1hjgtdQgBrTjnD8fnvY6TjbHMYWOY2n6vH373Jq70lE2lKJrsmeksezb8FJ4gUWpAzciXqUJxbXlM8LGb-OtqSpEA" alt="Chinese Manchurian &amp; rice" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHDede5aUy_q-kDJZJa8QNtEQijqQO62AwFLR85qGtd5IeVia6mX_395w9ELqavc9SniZ_M9REroSltRzaNDx1aSX4-pNsTMgbIlayp85zqbKH5B3tsMOUTdl0pO8I_Hu1AuegwZxV4iMZo_uTbDge7aTr98TDA3LEhj2t-LUgE3jotzL-tnsKdB6gTUI1sU8Oe1h-ANAtU2vrWAL_qkK2C8w7_Lfu3emdOORKM6FM-2k7ZqRnloNfu9c" alt="Stone-baked tandoori pizza" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHcNktAmzNbHJb_mfgnwrgVbuu941bYR4j_xnqIm030nBJYWrRrtIwuc-3Mh9p3l2e7FDtEBawDKKEpgIoRRgrCdbXQ-92xsd0AQM_2RvbdK3oOuTsiGuKmhNqyy4tXzBHC7HqXQP2LVDO6C_UjjYNKeKd8x4KpY5FyR4r1657CHo7c6dzpNogqlY88zEtFLF7prEM7D3BRkJ31TxvcFzf0MZr6BHJ3tjdzc_pT_Sun7BHYw-xMA" alt="Traditional matka biryani" class="w-full aspect-[4/3] object-cover rounded-md border border-dark-outline-variant">
+      </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <div class="lg:col-span-5 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest">Visit or Call</span>
+        <h2 class="font-headline text-headline-sm text-dark-on-surface">Contact &amp; Hours</h2>
+        <div class="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+          <p><strong class="text-dark-on-surface">Address:</strong> Near Civil Chowk, Daska City, Punjab, Pakistan</p>
+          <p><strong class="text-dark-on-surface">Hours:</strong> Monday – Sunday, 1:00 PM – 1:00 AM</p>
+          <p><strong class="text-dark-on-surface">Phone / WhatsApp:</strong> <a href="tel:+923444900136" class="text-dark-primary tabular-nums hover:underline">+92 344 4900136</a></p>
+        </div>
+        <a href="https://wa.me/923444900136" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider">Message on WhatsApp</a>
+      </div>
+
+      <form id="contact-demo-form" class="lg:col-span-7 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-sm text-dark-on-surface">Send an Inquiry (Demo)</h2>
+          <p class="font-label text-label-sm text-dark-primary mt-1">Demonstration form only — no data is transmitted.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <input type="text" required placeholder="Your Name" class="rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface">
+          <input type="tel" required placeholder="Phone Number" class="rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface">
+        </div>
+        <textarea rows="3" required placeholder="Table reservation or catering inquiry..." class="rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-2.5 text-body-md text-dark-on-surface"></textarea>
+        <button type="submit" class="self-start px-6 py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider">Submit Demo Inquiry</button>
+        <p id="contact-status" hidden class="font-body text-body-md text-dark-primary">Demo inquiry noted locally. For real inquiries, call +92 344 4900136.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant py-8 px-gutter-md text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant">
+      Dynasty Eat &amp; Greet · Civil Chowk, Daska · +92 344 4900136 · Independent Website Demonstration
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('contact-demo-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('contact-status').hidden = false;
+    });
+  </script>
+
+
+</body></html>

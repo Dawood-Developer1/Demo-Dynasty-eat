@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynasty Eat &amp; Greet — Family Dining in Daska, Pakistan (Demo)</title>
+  <meta name="description" content="Independent demonstration website for Dynasty Eat &amp; Greet near Civil Chowk, Daska. Explore Pakistani karahi, charcoal BBQ platters, Chinese, pizza, and WhatsApp ordering.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 32 32&#39;%3E%3Crect width=&#39;32&#39; height=&#39;32&#39; rx=&#39;6&#39; fill=&#39;%2316130E&#39;/%3E%3Ctext x=&#39;16&#39; y=&#39;22&#39; text-anchor=&#39;middle&#39; font-family=&#39;Georgia,serif&#39; font-size=&#39;18&#39; fill=&#39;%23E8C177&#39;%3ED%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C8A45D',
+        'success': '#6EE7B7',
+        'warning': '#FCD34D',
+        'light-primary': '#775A1A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C8A45D',
+        'light-on-primary-container': '#261900',
+        'light-secondary': '#6C5C3F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F6E0BB',
+        'light-on-secondary-container': '#3B2F15',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1E1B16',
+        'light-surface': '#FFF8F2',
+        'light-surface-container-low': '#FBF2E9',
+        'light-surface-container': '#F5EDE4',
+        'light-surface-container-high': '#EFE7DE',
+        'light-on-surface': '#1E1B16',
+        'light-on-surface-variant': '#4D4639',
+        'light-outline': '#7F7667',
+        'light-outline-variant': '#D1C5B4',
+        'dark-primary': '#E8C177',
+        'dark-on-primary': '#402D00',
+        'dark-primary-container': '#C8A45D',
+        'dark-on-primary-container': '#261900',
+        'dark-secondary': '#D9C4A0',
+        'dark-on-secondary': '#3B2F15',
+        'dark-secondary-container': '#55472C',
+        'dark-on-secondary-container': '#F6E0BB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#16130E',
+        'dark-on-background': '#E9E1D9',
+        'dark-surface': '#16130E',
+        'dark-surface-container-lowest': '#110E09',
+        'dark-surface-container-low': '#1E1B16',
+        'dark-surface-container': '#221F1A',
+        'dark-surface-container-high': '#2D2924',
+        'dark-surface-container-highest': '#38342E',
+        'dark-on-surface': '#E9E1D9',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4D4639',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-dark-surface-container-lowest border-b border-dark-outline-variant px-gutter-md py-gutter-sm text-center">
+    <p class="font-label text-label-sm text-dark-on-surface-variant tracking-wide" data-design-text-token="label-sm">
+      Near Civil Chowk, Daska · Open Daily 1:00 PM – 1:00 AM · Independent Website Demonstration
+    </p>
+  </div>
+
+  <!-- Sticky Luxury Navigation -->
+  <header class="sticky top-0 z-40 bg-dark-surface/95 border-b border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded border border-dark-primary flex items-center justify-center font-headline text-title-lg text-dark-primary">D</span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-dark-on-surface leading-none" data-design-text-token="title-lg">Dynasty</span>
+          <span class="font-label text-label-sm text-dark-primary tracking-widest uppercase" data-design-text-token="label-sm">Eat &amp; Greet</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="Home.html" class="font-label text-label-lg text-dark-primary uppercase tracking-wider" data-design-text-token="label-lg">Home</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">Menu</a>
+        <a href="../menu/Menu.html?cat=BBQ" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">Platters &amp; Deals</a>
+        <a href="../about-gallery-contact/AboutGalleryContact.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary uppercase tracking-wider transition-colors duration-state-change" data-design-text-token="label-lg">About &amp; Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-search-btn" type="button" aria-label="Search menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">search</span>
+        </button>
+
+        <button id="open-cart-btn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-lg text-dark-primary" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+          <span id="cart-badge" class="font-label text-label-sm bg-dark-primary text-dark-on-primary px-2 py-0.5 rounded-full tabular-nums" data-design-text-token="label-sm">0</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle mobile menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" hidden class="lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-md">
+        <a href="Home.html" class="font-label text-label-lg text-dark-primary uppercase tracking-wider">Home</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider">Full Menu (149 Items)</a>
+        <a href="../menu/Menu.html?cat=BBQ" class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider">Platters &amp; Deals</a>
+        <a href="../checkout/CartAndCheckout.html" class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider">Cart &amp; Checkout</a>
+        <a href="../about-gallery-contact/AboutGalleryContact.html" class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider">About, Gallery &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Cinematic Hero -->
+    <section class="relative overflow-hidden border-b border-dark-outline-variant">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1u3QBUECOE8tjMdOzEiQJ7y0EZmauAiIdE7ak1xd4KWIWVlwZBnMSTHSp32Kj20JCcpOMkzADCeiSMQZnA0zzY3GlRk_mEwZRUnV9o7z1pMvOHph264uorCbcnHhQ2Pk1OtCPj0OSvDPCgPvlo2nGn4f109mmWTAhbpzzmCeDWdaPQ_53aBbbHufByw_rcu7eiyh9VM4IeTLKaXKNw7S8L_U9mPSDzTzIUYMN1cfv5aM0KRRPZ5UYbKYm" alt="Dynasty Eat &amp; Greet family dining table with karahi, charcoal BBQ platters, and biryani" class="w-full h-full object-cover opacity-45">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/85 to-dark-surface/40"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">
+            Daska’s Family Dining Destination · Civil Chowk
+          </span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            Charcoal Craft, Heritage Karahi &amp; Family Feasts
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            From sizzling Desi Ghee Karahi and live-fire Dynasty Gold Platters to wok-tossed Chinese and stone-baked pizzas — crafted fresh daily for dine-in, pickup, and delivery across Daska.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../menu/Menu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Menu</span>
+              <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../checkout/CartAndCheckout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-lg uppercase tracking-wider hover:border-dark-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Order via WhatsApp</span>
+            </a>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-dark-outline-variant/60">
+            <div>
+              <p class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">149 Dishes</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">22 Verified Categories</p>
+            </div>
+            <div>
+              <p class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">20–40 Min</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Delivery &amp; Pickup</p>
+            </div>
+            <div>
+              <p class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">1 PM – 1 AM</p>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Open Every Day</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Curated Kitchens</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-1" data-design-text-token="headline-lg">Explore by Cuisine</h2>
+        </div>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-primary hover:underline uppercase tracking-wider" data-design-text-token="label-lg">View All 22 Categories →</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <a href="../menu/Menu.html?cat=Karahi+%26+Handi" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI9-9uDjIKiFuML2nkVRZDoGDk-uLjBchlCW-0Trz4M0bBLPtQRW2IltQqqIIt6axDGK2Q2uo3Y3nkbS25mwE4VX_PanYNZ-NSX2WIHJtDlcLeNp4D9kfUdvOJCHXPoRHNSDusDvz5enVYhjc1O3LEHItmW5UkHQCmNOBtqavXiLI5HX_JVrW4Rn8JbeSfCDHRxwn209NwDhJxl7qsytapd_KhOjeuMFnEa72gK40mLMI_5wxhSorAJw" alt="Mutton Special Dynasty Karahi in desi ghee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Karahi &amp; Handi</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">27 Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Desi ghee mutton, chicken &amp; beef karahis, Shinwari &amp; Makhni handis.</p>
+          </div>
+        </a>
+
+        <a href="../menu/Menu.html?cat=BBQ" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw" alt="Dynasty Gold BBQ Platter" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">BBQ &amp; Platters</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">17 Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Dynasty Gold &amp; Silver Platters, Mandi platters, malai boti &amp; seekh kababs.</p>
+          </div>
+        </a>
+
+        <a href="../menu/Menu.html?cat=Chinese" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXhW3lDKFEwvfiWtyqd0uYt_X72eM_o6pkxD6tokGg-IZa6HkWUMX0PyaVFjbDQA01IJs5FfsxrbWFWvOAHBTie6QkdmGhVvoo4FHNBe4Wnhf82sX2i2fYQ0_wVw9w0RkBbJBV5-klsg3k1drBB1IJG5t_wLZz53LzRK1hjgtdQgBrTjnD8fnvY6TjbHMYWOY2n6vH373Jq70lE2lKJrsmeksezb8FJ4gUWpAzciXqUJxbXlM8LGb-OtqSpEA" alt="Chicken Manchurian and Egg Fried Rice" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Chinese Cuisine</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">14 Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Chicken Manchurian, Chilli Dry, Thai Chowmein, and Dynasty Special Rice.</p>
+          </div>
+        </a>
+
+        <a href="../menu/Menu.html?cat=Pakistani+Food" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHcNktAmzNbHJb_mfgnwrgVbuu941bYR4j_xnqIm030nBJYWrRrtIwuc-3Mh9p3l2e7FDtEBawDKKEpgIoRRgrCdbXQ-92xsd0AQM_2RvbdK3oOuTsiGuKmhNqyy4tXzBHC7HqXQP2LVDO6C_UjjYNKeKd8x4KpY5FyR4r1657CHo7c6dzpNogqlY88zEtFLF7prEM7D3BRkJ31TxvcFzf0MZr6BHJ3tjdzc_pT_Sun7BHYw-xMA" alt="Pakistani chef specialties and Matka Biryani" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Pakistani Cuisine</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">15+ Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Mutton Matka Gosht, Mutton Rosh, Junglee Pulao, and Matka Biryani.</p>
+          </div>
+        </a>
+
+        <a href="../menu/Menu.html?cat=Pizza" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHDede5aUy_q-kDJZJa8QNtEQijqQO62AwFLR85qGtd5IeVia6mX_395w9ELqavc9SniZ_M9REroSltRzaNDx1aSX4-pNsTMgbIlayp85zqbKH5B3tsMOUTdl0pO8I_Hu1AuegwZxV4iMZo_uTbDge7aTr98TDA3LEhj2t-LUgE3jotzL-tnsKdB6gTUI1sU8Oe1h-ANAtU2vrWAL_qkK2C8w7_Lfu3emdOORKM6FM-2k7ZqRnloNfu9c" alt="Dynasty Special and Crown Crust Pizza" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Pizza &amp; Pasta</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">17 Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Dynasty Special, Crown Crust, Doner Pizza, and creamy Alfredo Pasta.</p>
+          </div>
+        </a>
+
+        <a href="../menu/Menu.html?cat=Burgers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col hover:border-dark-primary transition-colors duration-state-change">
+          <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaelyI97uG0iXmepvtu3DRQJ-K0TTvzOvX-2VAkTQLydjDxphAb42_tEsP3mBKlHXHCPdP83vlXQJww54HQoDlr4qaSoUTB_obv3D6tAjPTMiHoHsm_K5Bq3iw4YUop9jUAbYxcUC7sor5CBYKESotWQJawOvscwBNXn_cuVUUXmEam2IGzZcL_BEJgufEpkSHikADfRPZW-yScENEKUP0_UKPMFBbKwc0y5iKnhLapFMNg6b-U0cC5sk" alt="Zinger Burger and Loaded Fries" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Burgers &amp; Fast Food</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">25 Items</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Zinger &amp; Lava Burgers, Loaded Fries, Club Sandwiches, and Paratha Rolls.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Signature Dishes & Family Platters -->
+    <section class="bg-dark-surface-container-low border-y border-dark-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Chef Specialties &amp; Feast Platters</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-1" data-design-text-token="headline-lg">Signature Dishes</h2>
+          </div>
+          <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-primary hover:underline uppercase tracking-wider" data-design-text-token="label-lg">Order Full Menu →</a>
+        </div>
+
+        <div id="signature-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated cleanly via JS from verified Foori items -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Deals & Offers -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Value Combos</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface mt-1" data-design-text-token="headline-lg">Family Deals &amp; Offers</h2>
+        </div>
+        <a href="../menu/Menu.html?cat=Deals" class="font-label text-label-lg text-dark-primary hover:underline uppercase tracking-wider" data-design-text-token="label-lg">All 7 Deals →</a>
+      </div>
+
+      <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Populated from verified Foori Deals -->
+      </div>
+    </section>
+
+    <!-- Restaurant Story & Gallery Preview -->
+    <section class="bg-dark-surface-container-low border-y border-dark-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 rounded-md overflow-hidden border border-dark-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAUZXNh6rEW7LmfqTCwzKj0mDCsXz4O-CK09y4Zu8vZZthc_1PZ0_hByOjI_MjnRdkZYma7e86BiNo-Mms-0Wez0hMSJusfq6hpPi3cVATZnVlKwZSr0TNAi98V3qSXKg-YPzdBLJNYewAbV1RpWseRHpyeq3L15yAIz1Qp6gjvGeOZsl0yXcGTkzxKpBML346BO7knE8CKb_ojZ94XOA2dqZg1H-UT0308kAoJ8tMR2VLAvvdQXasZhCDvrg" alt="Warm charcoal and champagne-gold dining room atmosphere (demonstration visual)" class="w-full h-80 md:h-96 object-cover">
+        </div>
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Demonstration Editorial · Daska</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">A Gathering Table Near Civil Chowk</h2>
+          <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Dynasty Eat &amp; Greet brings families together over charcoal-grilled platters, traditional Desi Ghee karahis, and contemporary fast food — open daily from afternoon till late night.
+          </p>
+          <div class="flex flex-wrap gap-gutter-md pt-gutter-sm">
+            <a href="../about-gallery-contact/AboutGalleryContact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm px-5 py-2.5 rounded border border-dark-outline-variant bg-dark-surface-container text-dark-primary font-label text-label-lg uppercase tracking-wider hover:border-dark-primary transition-colors">
+              <span data-design-text-token="label-lg">Story, Gallery &amp; Location</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Direct Contact -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Location</span>
+          <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Civil Chowk, Daska</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Daska City, Punjab, Pakistan. Dine-in, takeaway, and 20–40 min local delivery.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Hours</span>
+          <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">1:00 PM – 1:00 AM</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Open Monday through Sunday, including late-night family dining.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-dark-primary uppercase tracking-widest" data-design-text-token="label-sm">Direct Line</span>
+          <h3 class="font-headline text-headline-sm text-dark-on-surface tabular-nums" data-design-text-token="headline-sm">+92 344 4900136</h3>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <a href="tel:+923444900136" class="font-label text-label-lg text-dark-primary hover:underline" data-design-text-token="label-lg">Call Restaurant</a>
+            <span class="text-dark-outline">·</span>
+            <a href="../checkout/CartAndCheckout.html" class="font-label text-label-lg text-dark-primary hover:underline" data-design-text-token="label-lg">WhatsApp Order</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Premium Footer -->
+  <footer class="bg-dark-surface-container-lowest border-t border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-12 grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <span class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Dynasty Eat &amp; Greet</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Family restaurant near Civil Chowk, Daska. Menu items and prices referenced from public Foori.pk listing.
+        </p>
+        <p class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">
+          Notice: Independently created sales demonstration — not an official restaurant website.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider mb-1" data-design-text-token="label-lg">Explore</span>
+        <a href="../menu/Menu.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-primary">Full Menu</a>
+        <a href="../product-details/ProductDetails.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-primary">Signature Platter</a>
+        <a href="../checkout/CartAndCheckout.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-primary">Cart &amp; Checkout</a>
+        <a href="../about-gallery-contact/AboutGalleryContact.html" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-primary">About &amp; Contact</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-dark-on-surface uppercase tracking-wider mb-1" data-design-text-token="label-lg">Contact</span>
+        <span class="font-body text-body-md text-dark-on-surface-variant">Civil Chowk, Daska, Pakistan</span>
+        <span class="font-body text-body-md text-dark-on-surface-variant tabular-nums">1:00 PM – 1:00 AM Daily</span>
+        <a href="tel:+923444900136" class="font-label text-label-sm text-dark-primary tabular-nums">+92 344 4900136</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Overlay -->
+  <div id="search-overlay" hidden class="fixed inset-0 z-50 bg-dark-surface/95 flex items-start justify-center p-gutter-md md:p-gutter-xl">
+    <div class="w-full max-w-2xl rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md mt-8">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-dark-on-surface">Search Menu</h2>
+        <button id="close-search-btn" type="button" aria-label="Close search" class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-dark-primary">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <input id="overlay-search-input" type="search" placeholder="Search karahi, platters, zinger, biryani..." class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant px-4 py-3 text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+      <div id="overlay-search-results" class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside id="cart-drawer" hidden aria-label="Shopping Cart" class="fixed inset-0 z-50 flex justify-end bg-dark-surface/80">
+    <div class="w-full max-w-md bg-dark-surface-container border-l border-dark-outline-variant h-full flex flex-col">
+      <div class="p-gutter-lg border-b border-dark-outline-variant flex items-center justify-between">
+        <div>
+          <h2 class="font-headline text-headline-sm text-dark-on-surface">Your Order</h2>
+          <p class="font-label text-label-sm text-dark-on-surface-variant">Saved locally in your browser</p>
+        </div>
+        <button id="close-cart-btn" type="button" aria-label="Close cart" class="w-9 h-9 rounded-full border border-dark-outline-variant flex items-center justify-center text-dark-on-surface hover:border-dark-primary">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="drawer-cart-items" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md"></div>
+      <div class="p-gutter-lg border-t border-dark-outline-variant bg-dark-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-dark-on-surface-variant">Subtotal</span>
+          <span id="drawer-subtotal" class="font-headline text-headline-sm text-dark-primary tabular-nums">Rs 0</span>
+        </div>
+        <a href="../checkout/CartAndCheckout.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">
+          <span>Proceed to Cart &amp; Checkout</span>
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Feedback -->
+  <div id="toast" hidden role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 rounded bg-dark-surface-container-high border border-dark-primary px-5 py-3 text-body-md text-dark-on-surface"></div>
+
+  <script data-stitch-original-script="1903d59145498a30===../../images/bbq_gold_platter.jpg|||8f5b26bd0b5eba35===../../images/karahi_desi_ghee.jpg|||2a23d9e4a705b050===../../images/biryani_matka.jpg|||fc8968c225a0d707===../../images/chinese_wok_cuisine.jpg|||743c30ea553cc2f0===../../images/stone_baked_pizza.jpg|||1903d59145498a30===../../images/bbq_gold_platter.jpg">
+    (function() {
+      const CART_KEY = 'dynasty_daska_cart_v1';
+
+      const SIGNATURE_ITEMS = [
+        { id: 'bbq-gold-platter', name: 'Dynasty Gold Platter', category: 'BBQ', price: 6500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw', desc: '6 malai boti, 6 green boti, 6 tikka boti, 6 shashlik boti, 2 Turkish kabab, 2 reshmi kabab, 2 beef kabab, 1 tikka piece, 4 fish tikka, 4 Rajasthani tikka, Afghani pulao, 2 roghni naan, mint raita, BBQ sauce.' },
+        { id: 'mutton-special-dynasty-karahi', name: 'Mutton Special Dynasty Karahi (Desi Ghee)', category: 'Karahi & Handi', price: 2700, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDI9-9uDjIKiFuML2nkVRZDoGDk-uLjBchlCW-0Trz4M0bBLPtQRW2IltQqqIIt6axDGK2Q2uo3Y3nkbS25mwE4VX_PanYNZ-NSX2WIHJtDlcLeNp4D9kfUdvOJCHXPoRHNSDusDvz5enVYhjc1O3LEHItmW5UkHQCmNOBtqavXiLI5HX_JVrW4Rn8JbeSfCDHRxwn209NwDhJxl7qsytapd_KhOjeuMFnEa72gK40mLMI_5wxhSorAJw', desc: 'Slow-simmered tender mutton finished in pure desi ghee with fresh ginger and green chillies.' },
+        { id: 'mutton-matka-gosht', name: 'Mutton Matka Gosht', category: 'Pakistani Food', price: 5495, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDHcNktAmzNbHJb_mfgnwrgVbuu941bYR4j_xnqIm030nBJYWrRrtIwuc-3Mh9p3l2e7FDtEBawDKKEpgIoRRgrCdbXQ-92xsd0AQM_2RvbdK3oOuTsiGuKmhNqyy4tXzBHC7HqXQP2LVDO6C_UjjYNKeKd8x4KpY5FyR4r1657CHo7c6dzpNogqlY88zEtFLF7prEM7D3BRkJ31TxvcFzf0MZr6BHJ3tjdzc_pT_Sun7BHYw-xMA', desc: 'Dynasty chef specialty slow-cooked in a traditional sealed clay matka.' },
+        { id: 'chicken-manchurian', name: 'Chicken Manchurian', category: 'Chinese', price: 1350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCXhW3lDKFEwvfiWtyqd0uYt_X72eM_o6pkxD6tokGg-IZa6HkWUMX0PyaVFjbDQA01IJs5FfsxrbWFWvOAHBTie6QkdmGhVvoo4FHNBe4Wnhf82sX2i2fYQ0_wVw9w0RkBbJBV5-klsg3k1drBB1IJG5t_wLZz53LzRK1hjgtdQgBrTjnD8fnvY6TjbHMYWOY2n6vH373Jq70lE2lKJrsmeksezb8FJ4gUWpAzciXqUJxbXlM8LGb-OtqSpEA', desc: 'Classic wok-tossed chicken in rich garlic-tomato Manchurian gravy.' },
+        { id: 'dynasty-special-pizza', name: 'Dynasty Special Pizza', category: 'Pizza', price: 1600, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCHDede5aUy_q-kDJZJa8QNtEQijqQO62AwFLR85qGtd5IeVia6mX_395w9ELqavc9SniZ_M9REroSltRzaNDx1aSX4-pNsTMgbIlayp85zqbKH5B3tsMOUTdl0pO8I_Hu1AuegwZxV4iMZo_uTbDge7aTr98TDA3LEhj2t-LUgE3jotzL-tnsKdB6gTUI1sU8Oe1h-ANAtU2vrWAL_qkK2C8w7_Lfu3emdOORKM6FM-2k7ZqRnloNfu9c', desc: 'House signature stone-baked pizza layered with spiced chicken and golden mozzarella.' },
+        { id: 'mandi-platter-1', name: 'Mandi Platter 1', category: 'BBQ', price: 3995, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7mQU8eM606JSyIC-29DkX5_Y5tOdn3h8zsyecJQ47cHwYbeBAQuAFCytayutz9qUxfS0rYv7Z73D9l9Cekg1woJkWuMPP34AtMS50MtyBZCid1tiGFYxRMpzMPWqDp0DRGIpVxxjFhyk6npTfmfFcXpBeq1tMqSQJj6yWsc2hqA4grD-pjQrn7wu-vFXDwdLnwGwvfr8R9qw42pCedxgnoc0eKormXljDGhRsXdX5QT-p9ksuiRdGiPw', desc: '4 fish tikka, 4 chicken boti, 2 beef kabab, 2 chicken kabab, Afghani pulao, mint raita, mandi sauce, 1.5L drink.' }
+      ];
+
+      const DEALS = [
+        { id: 'bbq-deal-1', name: 'BBQ Deal 1', price: 5099, desc: 'Leg or chest piece (1), malai & hariyali boti (3+3 pcs), chicken tikka (6 pcs), chicken & mutton seekh kabab (1+1), full chicken karahi, roti, 2 raita, salad, 1.5L drink.' },
+        { id: 'bbq-deal-2', name: 'BBQ Deal 2', price: 2800, desc: 'Leg or chest piece (1), malai & hariyali boti (3+3 pcs), wings red/black pepper (6 pcs), chicken & mutton seekh kabab (1+1), pulao, raita, salad, 1L drink.' },
+        { id: 'fast-food-deal-5', name: 'Fast Food Deal 5', price: 2750, desc: '4 zinger burgers, 10 pc wings, large fries, 1.5 litre drink.' },
+        { id: 'fast-food-deal-4', name: 'Fast Food Deal 4', price: 2100, desc: '2 zinger burgers, 2 tikka wraps, large fries, 1.5 litre drink.' }
+      ];
+
+      function readCart() {
+        try {
+          const raw = localStorage.getItem(CART_KEY);
+          return raw ? JSON.parse(raw) : [];
+        } catch (e) { return window.__memCart || []; }
+      }
+
+      function writeCart(items) {
+        window.__memCart = items;
+        try { localStorage.setItem(CART_KEY, JSON.stringify(items)); } catch (e) {}
+        renderCartUI();
+      }
+
+      function formatRs(n) { return 'Rs ' + Number(n).toLocaleString('en-PK'); }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.hidden = false;
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => { t.hidden = true; }, 2400);
+      }
+
+      function addToCart(item) {
+        const cart = readCart();
+        const existing = cart.find(c => c.id === item.id);
+        if (existing) existing.qty += 1;
+        else cart.push({ id: item.id, name: item.name, price: item.price, category: item.category || 'Menu', qty: 1 });
+        writeCart(cart);
+        showToast(item.name + ' added to cart');
+      }
+
+      function renderCartUI() {
+        const cart = readCart();
+        const count = cart.reduce((s, i) => s + i.qty, 0);
+        const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        document.getElementById('cart-badge').textContent = count;
+        document.getElementById('drawer-subtotal').textContent = formatRs(subtotal);
+
+        const list = document.getElementById('drawer-cart-items');
+        if (!cart.length) {
+          list.innerHTML = '<div class="text-center py-12 flex flex-col items-center gap-gutter-sm"><span class="material-symbols-outlined text-4xl text-dark-outline">shopping_bag</span><p class="font-body text-body-md text-dark-on-surface-variant">Your cart is empty. Add dishes from the menu.</p></div>';
+          return;
+        }
+        list.innerHTML = cart.map(item => `
+          <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="min-w-0">
+              <p class="font-title text-title-lg text-dark-on-surface truncate">${item.name}</p>
+              <p class="font-label text-label-sm text-dark-primary tabular-nums">${formatRs(item.price)} &times; ${item.qty}</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button data-cart-dec="${item.id}" type="button" class="w-8 h-8 rounded border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary">-</button>
+              <span class="font-label text-label-sm w-6 text-center tabular-nums">${item.qty}</span>
+              <button data-cart-inc="${item.id}" type="button" class="w-8 h-8 rounded border border-dark-outline-variant text-dark-on-surface hover:border-dark-primary">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Render signature cards
+      const sigGrid = document.getElementById('signature-grid');
+      sigGrid.innerHTML = SIGNATURE_ITEMS.map(item => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="aspect-[4/3] overflow-hidden bg-dark-surface-container-low">
+              <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">${item.name}</h3>
+                <span class="font-label text-label-sm text-dark-primary tabular-nums shrink-0" data-design-text-token="label-sm">${formatRs(item.price)}</span>
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">${item.desc}</p>
+            </div>
+          </div>
+          <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+            <a href="../product-details/ProductDetails.html?item=${item.id}" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">Details</a>
+            <button data-add-id="${item.id}" type="button" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">Add to Cart</button>
+          </footer>
+        </article>
+      `).join('');
+
+      // Render deals
+      const dealsGrid = document.getElementById('deals-grid');
+      dealsGrid.innerHTML = DEALS.map(d => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <h3 class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">${d.name}</h3>
+              <span class="font-label text-label-sm text-dark-primary tabular-nums shrink-0" data-design-text-token="label-sm">${formatRs(d.price)}</span>
+            </div>
+            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">${d.desc}</p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-dark-on-surface-variant">Verified Foori.pk Combo</span>
+            <button data-add-deal="${d.id}" type="button" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-dark-primary-container transition-colors">Add Deal</button>
+          </footer>
+        </article>
+      `).join('');
+
+      document.addEventListener('click', (e) => {
+        const addBtn = e.target.closest('[data-add-id]');
+        if (addBtn) {
+          const item = SIGNATURE_ITEMS.find(i => i.id === addBtn.getAttribute('data-add-id'));
+          if (item) addToCart(item);
+        }
+        const dealBtn = e.target.closest('[data-add-deal]');
+        if (dealBtn) {
+          const deal = DEALS.find(d => d.id === dealBtn.getAttribute('data-add-deal'));
+          if (deal) addToCart({ id: deal.id, name: deal.name, price: deal.price, category: 'Deals' });
+        }
+        const inc = e.target.closest('[data-cart-inc]');
+        if (inc) {
+          const cart = readCart();
+          const item = cart.find(c => c.id === inc.getAttribute('data-cart-inc'));
+          if (item) { item.qty += 1; writeCart(cart); }
+        }
+        const dec = e.target.closest('[data-cart-dec]');
+        if (dec) {
+          let cart = readCart();
+          const id = dec.getAttribute('data-cart-dec');
+          const item = cart.find(c => c.id === id);
+          if (item) {
+            item.qty -= 1;
+            if (item.qty <= 0) cart = cart.filter(c => c.id !== id);
+            writeCart(cart);
+          }
+        }
+      });
+
+      // Nav & Overlay toggles
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        const nav = document.getElementById('mobile-nav');
+        nav.hidden = !nav.hidden;
+      });
+      document.getElementById('open-cart-btn').addEventListener('click', () => {
+        document.getElementById('cart-drawer').hidden = false;
+      });
+      document.getElementById('close-cart-btn').addEventListener('click', () => {
+        document.getElementById('cart-drawer').hidden = true;
+      });
+      document.getElementById('open-search-btn').addEventListener('click', () => {
+        document.getElementById('search-overlay').hidden = false;
+        document.getElementById('overlay-search-input').focus();
+      });
+      document.getElementById('close-search-btn').addEventListener('click', () => {
+        document.getElementById('search-overlay').hidden = true;
+      });
+
+      document.getElementById('overlay-search-input').addEventListener('input', (e) => {
+        const q = e.target.value.trim().toLowerCase();
+        const box = document.getElementById('overlay-search-results');
+        if (!q) { box.innerHTML = ''; return; }
+        const all = SIGNATURE_ITEMS.concat(DEALS);
+        const hits = all.filter(i => i.name.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q));
+        if (!hits.length) {
+          box.innerHTML = '<p class="font-body text-body-md text-dark-on-surface-variant py-4">No matching highlights here. <a href="../menu/Menu.html?q=' + encodeURIComponent(q) + '" class="text-dark-primary underline">Search all 149 dishes &rarr;</a></p>';
+          return;
+        }
+        box.innerHTML = hits.map(h => `
+          <div class="flex items-center justify-between gap-gutter-md p-gutter-sm rounded bg-dark-surface-container-low border border-dark-outline-variant">
+            <div>
+              <p class="font-title text-title-lg text-dark-on-surface">${h.name}</p>
+              <p class="font-label text-label-sm text-dark-primary tabular-nums">${formatRs(h.price)}</p>
+            </div>
+            <a href="../menu/Menu.html?q=${encodeURIComponent(h.name)}" class="font-label text-label-lg text-dark-primary hover:underline">View in Menu</a>
+          </div>
+        `).join('');
+      });
+
+      renderCartUI();
+    })();
+  </script>
+
+
+</body></html>
