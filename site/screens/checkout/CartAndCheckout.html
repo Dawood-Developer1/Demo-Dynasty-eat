@@ -271,10 +271,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const raw = localStorage.getItem(CART_KEY);
           if (raw) return JSON.parse(raw);
         } catch (e) {}
-        return window.__memCart || [
-          { id: 'bbq-gold-platter', name: 'Dynasty Gold Platter', price: 6500, category: 'BBQ', qty: 1 },
-          { id: 'mutton-karahi', name: 'Mutton Special Dynasty Karahi (Desi Ghee)', price: 2700, category: 'Karahi & Handi', qty: 1 }
-        ];
+        return window.__memCart || [];
       }
       function writeCart(items) {
         window.__memCart = items;
