@@ -2,9 +2,9 @@
 
 ## Current Status
 
-GitHub Pages is enabled and configured to publish the `main` branch root. `index.html` forwards visitors to `screens/home/Home.html`.
+The site is published on GitHub Pages from the `main` branch root. The latest Pages build completed successfully.
 
-Expected URL after a successful deployment: `https://dawood-developer1.github.io/Demo-Ajwa-Bakers/`.
+Live URL: `https://dawood-developer1.github.io/Demo-Ajwa-Bakers/`.
 
 ## Hosting Details
 
